@@ -3,5 +3,5 @@
 ## foo bar
 * lorem ipsum
 * lorem ipsum
-* [foo]<foo.md>
+* [foo](foo.md)
 
